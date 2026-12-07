@@ -1,4 +1,4 @@
-# Student Academic Performance Tracker
+# Student Grade Academic Tracker
 
 **Created by:** Miranda Acon & Natalia De Prisco  
 **Course:** BTE320 — Python Programming Capstone
